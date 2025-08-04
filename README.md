@@ -42,8 +42,8 @@ Berikut beberapa tampilan antarmuka aplikasi:
 
 1. **Clone Repository**
     ```sh
-    git clone https://github.com/mahyudindev/your_project_name.git
-    cd your_project_name
+    git clone https://github.com/mahyudindev/E-Rajal.git
+    cd E-Rajal
     ```
 
 2. **Install Dependency PHP**
